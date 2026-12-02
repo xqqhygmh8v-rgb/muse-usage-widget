@@ -1,7 +1,10 @@
 {
-  "updated_at": "2026-12-02T21:35:48+08:00",
+  "updated_at": "2026-12-02T22:07:20+08:00",
   "plan": "Free",
   "percent_used": 38,
   "resets_at": "2026-12-03T18:05:00+08:00",
-  "additional_tokens": { "percent_used": 0, "left_label": "30B tokens left" }
+  "additional_tokens": {
+    "percent_used": 0,
+    "left_label": "30B tokens left"
+  }
 }
